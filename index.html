@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="All-in-one finance calculators: Income Tax, SIP, NPS, EMI, FD, RD, GST, PPF, Retirement and more. Free, fast and private." />
+  <title>CalcHub — Finance Calculators</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand" id="brandHome" role="button" tabindex="0" title="Go to home" aria-label="Go to home">
+        <span class="brand-logo">🧮</span>
+        <span class="brand-name">CalcHub</span>
+      </div>
+      <button class="home-btn" id="homeBtn" aria-label="Go to home">🏠 <span>Home</span></button>
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search calculators…" aria-label="Search calculators" />
+      </div>
+      <nav class="nav" id="nav" aria-label="Calculators"></nav>
+      <div class="sidebar-footer">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙 <span>Dark</span></button>
+        <p class="disclaimer">For informational use only. Not financial advice.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div class="topbar-title">
+          <h1 id="calcTitle">Calculators</h1>
+          <p id="calcDesc">Pick a calculator from the menu.</p>
+        </div>
+      </header>
+
+      <section class="content" id="content"></section>
+
+      <footer class="footer">
+        <p>CalcHub · Built for Vercel · All calculations run locally in your browser.</p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="js/format.js"></script>
+  <script src="js/calculators.js"></script>
+  <script src="js/calc/sip.js"></script>
+  <script src="js/calc/lumpsum.js"></script>
+  <script src="js/calc/target-sip.js"></script>
+  <script src="js/calc/nps.js"></script>
+  <script src="js/calc/retirement.js"></script>
+  <script src="js/calc/ppf.js"></script>
+  <script src="js/calc/emi.js"></script>
+  <script src="js/calc/fd.js"></script>
+  <script src="js/calc/rd.js"></script>
+  <script src="js/calc/tax.js"></script>
+  <script src="js/calc/gst.js"></script>
+  <script src="js/calc/hra.js"></script>
+  <script src="js/calc/gratuity.js"></script>
+  <script src="js/calc/compound.js"></script>
+  <script src="js/calc/cagr.js"></script>
+  <script src="js/calc/inflation.js"></script>
+  <script src="js/calc/image-converter.js"></script>
+  <script src="js/calc/file-editor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

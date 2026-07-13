@@ -31,12 +31,3 @@ bin/
 
 ### Vercel ###
 .vercel
->>>>>>> - REPLACE
-</replace_in_file>
-<task_progress>
-- [x] Check git state and existing config
-- [x] Ensure Vercel config (vercel.json) is correct
-- [x] Add .gitignore if needed
-- [x] Commit all files
-- [x] Push to GitHub repo
-</task_progress>

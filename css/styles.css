@@ -251,12 +251,7 @@ tbody tr:hover { background: var(--surface-2); }
 @media (max-width: 860px) {
   .editor-full .editor-wrap { height: calc(100vh - 300px); }
 }
->>>>>>> - REPLACE
-</replace_in_file>
-<task_progress>
-- [x] Make file editor full-screen (width + device height)
-- [ ] Verify
-</task_progress>
+
 .dropzone {
   border: 2px dashed var(--border); border-radius: var(--radius-sm);
   padding: 28px; text-align: center; cursor: pointer; color: var(--text-muted);
